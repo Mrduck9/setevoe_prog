@@ -1,0 +1,3 @@
+2026-12-10 10:00:00 INFO  HTTP server started
+2026-12-10 10:00:05 INFO  GET /site/index.txt 200 OK
+2026-12-10 10:00:09 WARN  GET /site/missing.txt 404 NOT FOUND
